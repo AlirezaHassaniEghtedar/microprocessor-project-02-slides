@@ -553,10 +553,10 @@ h1{font-family:inherit!important;font-size:39px!important;line-height:1.4!import
 ```cpp {1-2|3-6|7-9}
 Serial.begin(115200);
 pinMode(swPin, INPUT_PULLUP);
-pinMode(in1Pin, OUTPUT);
-pinMode(in2Pin, OUTPUT);
-pinMode(in3Pin, OUTPUT);
-pinMode(in4Pin, OUTPUT);
+pinMode(led1Pin, OUTPUT);
+pinMode(led2Pin, OUTPUT);
+pinMode(led3Pin, OUTPUT);
+pinMode(led4Pin, OUTPUT);
 lcd.init();
 lcd.backlight();
 lcd.clear();
@@ -659,8 +659,8 @@ h1{font-family:inherit!important;font-size:39px!important;line-height:1.4!import
 if (yVal > 2300) {
   int pwm1 = map(yVal, 2300, 4095, 0, 255);
   speed1 = map(yVal, 2300, 4095, 0, 100);
-  analogWrite(in1Pin, pwm1);
-  analogWrite(in2Pin, 0);
+  analogWrite(led1Pin, pwm1);
+  analogWrite(led2Pin, 0);
   dir1 = "CW ";
 ```
 
@@ -709,12 +709,12 @@ h1{font-family:inherit!important;font-size:39px!important;line-height:1.4!import
 } else if (yVal < 1800) {
   int pwm1 = map(yVal, 1800, 0, 0, 255);
   speed1 = map(yVal, 1800, 0, 0, 100);
-  analogWrite(in1Pin, 0);
-  analogWrite(in2Pin, pwm1);
+  analogWrite(led1Pin, 0);
+  analogWrite(led2Pin, pwm1);
   dir1 = "CCW";
 } else {
-  analogWrite(in1Pin, 0);
-  analogWrite(in2Pin, 0);
+  analogWrite(led1Pin, 0);
+  analogWrite(led2Pin, 0);
   speed1 = 0;
   dir1 = "STP";
 }
@@ -767,8 +767,8 @@ map حساب صحیح انجام می‌دهد. درست بیرون ناحیهٔ
 if (xVal > 2300) {
   int pwm2 = map(xVal, 2300, 4095, 0, 255);
   speed2 = map(xVal, 2300, 4095, 0, 100);
-  analogWrite(in3Pin, pwm2);
-  analogWrite(in4Pin, 0);
+  analogWrite(led3Pin, pwm2);
+  analogWrite(led4Pin, 0);
   dir2 = "CW ";
 } else if (xVal < 1800) {
   int pwm2 = map(xVal, 1800, 0, 0, 255);
@@ -819,10 +819,10 @@ h1{font-family:inherit!important;font-size:39px!important;line-height:1.4!import
 
 ```cpp {1-5|6-10}
 if (digitalRead(swPin) == LOW) {
-  analogWrite(in1Pin, 0);
-  analogWrite(in2Pin, 0);
-  analogWrite(in3Pin, 0);
-  analogWrite(in4Pin, 0);
+  analogWrite(led1Pin, 0);
+  analogWrite(led2Pin, 0);
+  analogWrite(led3Pin, 0);
+  analogWrite(led4Pin, 0);
   speed1 = 0;
   speed2 = 0;
   dir1 = "STP";
