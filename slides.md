@@ -1111,7 +1111,7 @@ h1{font-family:inherit!important;font-size:39px!important;line-height:1.4!import
 
 <div class="tw-head"><span>دانشگاه خوارزمی · درس ریزپردازنده</span><div class="tw-id"><b dir="ltr">TW2 / 23</b><i></i><strong>بخش اول تا چهارم</strong></div></div>
 
-<div class="thanks"><svg class="signal" viewBox="0 0 390 54" aria-hidden="true"><path d="M6 29 H99 L118 12 H155 V39 H190 V20 H224 L235 29 H383" stroke="#8adaca" stroke-width="3" fill="none"/></svg><h1>ممنونم از توجه شما</h1><p>خوشحال می‌شویم به پرسش‌های شما پاسخ دهیم.</p></div>
+<div class="thanks"><svg class="signal" viewBox="0 0 390 54" aria-hidden="true"><path d="M6 29 H99 L118 12 H155 V39 H190 V20 H224 L235 29 H383" stroke="#8adaca" stroke-width="3" fill="none"/></svg><h1>ممنونم از توجه شما</h1><p>اگر سوالی یا انتقادی داشتین خوشحال میشیم بشنویم</p></div>
 
 <style>
 @font-face {
